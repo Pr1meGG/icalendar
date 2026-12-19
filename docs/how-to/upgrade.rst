@@ -27,7 +27,8 @@ This section describes the breaking changes in icalendar 8.0.0, and how to adapt
 Parsing errors are recorded by default
 ''''''''''''''''''''''''''''''''''''''
 
-All components now ignore parsing exceptions by default, resolving :issue:`399`. This applies to the Calendar, Event, Todo, Journal, Freebusy, Alarm, and Timezone components.
+All components now ignore parsing exceptions by default, resolving :issue:`399`. This applies to the ``Calendar``, ``Event``, ``Todo``, ``Journal``, ``Freebusy``, ``Alarm``, and ``Timezone``
+components.
 Malformed content lines and property values are skipped or represented as broken properties, and the exception is recorded in the component's ``errors`` attribute.
 See :doc:`parse-errors` for how to inspect errors and broken properties, and :attr:`Component.ignore_exceptions <icalendar.cal.component.Component.ignore_exceptions>` for the parsing setting.
 
